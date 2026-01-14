@@ -1,0 +1,394 @@
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.exe
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.deps.json
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.runtimeconfig.json
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDanhMucKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.GenerateResource.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfoInputs.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfo.cs
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.CoreCompileInputs.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\refint\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.genruntimeconfig.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\ref\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.AssemblyReference.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.Up2Date
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMain.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmQuanLyKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.TimKiemHoaDon.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLogin.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.exe
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.deps.json
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.runtimeconfig.json
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.AssemblyReference.cache
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDanhMucKhachHang.resources
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLogin.resources
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMain.resources
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmQuanLyKhachHang.resources
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemKhachHang.resources
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.GenerateResource.cache
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfoInputs.cache
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfo.cs
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.CoreCompileInputs.cache
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.Up2Date
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\refint\QLbanhang.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.genruntimeconfig.cache
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\ref\QLbanhang.dll
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll.config
+C:\Users\minhne\Documents\Zalo Received Files\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLapHoaDon.resources
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.exe
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll.config
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.deps.json
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.runtimeconfig.json
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.pdb
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.pdb
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.AssemblyReference.cache
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLapHoaDon.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLogin.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMain.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmQuanLyKhachHang.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemHoaDon.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemKhachHang.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.GenerateResource.cache
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.GeneratedMSBuildEditorConfig.editorconfig
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfoInputs.cache
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfo.cs
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.CoreCompileInputs.cache
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.Up2Date
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.dll
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\refint\QLbanhang.dll
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.pdb
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.genruntimeconfig.cache
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\ref\QLbanhang.dll
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMThanhPho.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMSanPham.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.Properties.Resources.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrnDMQuanLyNhanVien.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMenu.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Customer.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Payment.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNguyenLieu.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNhaCungCap.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuNhap.resources
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuXuat.resources
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Office.Interop.Word.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmNhap.resources
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\RBush.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+D:\project-QLUD\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDoanhThu.resources
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\project-QLUD\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.exe
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\hinh1.jpg
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll.config
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.deps.json
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.runtimeconfig.json
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Office.Interop.Word.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.pdb
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.AssemblyReference.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Customer.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNguyenLieu.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNhaCungCap.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMSanPham.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMThanhPho.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDoanhThu.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLapHoaDon.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLogin.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMain.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMenu.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmNhap.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuNhap.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuXuat.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmQuanLyKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemHoaDon.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrnDMQuanLyNhanVien.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Payment.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.Properties.Resources.resources
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.GenerateResource.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfoInputs.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfo.cs
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.CoreCompileInputs.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.Up2Date
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\refint\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.genruntimeconfig.cache
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\ref\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\logo.jpg
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.exe
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\hinh1.jpg
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll.config
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.deps.json
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.runtimeconfig.json
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Office.Interop.Word.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.pdb
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.AssemblyReference.cache
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Customer.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.Frm.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNguyenLieu.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNhaCungCap.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMSanPham.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMThanhPho.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDoanhThu.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmKhoHang.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLapHoaDon.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLogin.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMain.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMenu.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmNhap.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuNhap.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuXuat.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmQuanLyKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemHoaDon.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemKhachHang.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrnDMQuanLyNhanVien.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Payment.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.Properties.Resources.resources
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.GenerateResource.cache
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfoInputs.cache
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfo.cs
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.CoreCompileInputs.cache
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.Up2Date
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\refint\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.pdb
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.genruntimeconfig.cache
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\ref\QLbanhang.dll
+C:\Users\minhne\source\repos\QLbanhang3\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Coffee Shop.png
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.exe
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Coffee Shop.png
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\hinh1.jpg
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll.config
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.deps.json
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.runtimeconfig.json
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\QLbanhang.pdb
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\EPPlus.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\EPPlus.Interfaces.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Microsoft.Office.Interop.Word.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\RBush.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Security.Cryptography.Xml.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.dll
+D:\QLbanhang\QLbanhang\QLbanhang\bin\Debug\net8.0-windows\Myusercontrol.pdb
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.AssemblyReference.cache
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Customer.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.Frm.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmCongThuc.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNguyenLieu.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMNhaCungCap.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMSanPham.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDMThanhPho.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmDoanhThu.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmKhoHang.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLapHoaDon.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmLogin.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMain.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmMenu.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmNhap.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuNhap.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmPhieuXuat.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmQuanLyKhachHang.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemHoaDon.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrmTimKiemKhachHang.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.FrnDMQuanLyNhanVien.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\PaymentApp.Payment.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.Properties.Resources.resources
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.GenerateResource.cache
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.GeneratedMSBuildEditorConfig.editorconfig
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfoInputs.cache
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.AssemblyInfo.cs
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.CoreCompileInputs.cache
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.csproj.Up2Date
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.dll
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\refint\QLbanhang.dll
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.pdb
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\QLbanhang.genruntimeconfig.cache
+D:\QLbanhang\QLbanhang\QLbanhang\obj\Debug\net8.0-windows\ref\QLbanhang.dll

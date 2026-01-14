@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLbanhang\\QLbanhang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frndmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frndmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frndmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frndmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmlaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmlaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmcongthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmcongthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmcongthuc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmcongthuc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmcongthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmcongthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|D:\\QLbanhang\\QLbanhang\\qlbanhang\\frmdmsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmdmsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|D:\\QLbanhang\\QLbanhang\\qlbanhang\\frmphieuxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmphieuxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmlaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmlaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrnDMQuanLyNhanVien.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrnDMQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrnDMQuanLyNhanVien.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrnDMQuanLyNhanVien.cs*",
+              "RelativeToolTip": "QLbanhang\\FrnDMQuanLyNhanVien.cs*",
+              "ViewState": "AgIAANYAAAAAAAAAAAAIwOQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T09:16:14.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrnDMQuanLyNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrnDMQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrnDMQuanLyNhanVien.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrnDMQuanLyNhanVien.cs [Design]*",
+              "RelativeToolTip": "QLbanhang\\FrnDMQuanLyNhanVien.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T09:15:41.312Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmLapHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmLapHoaDon.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmLapHoaDon.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmLapHoaDon.cs [Design]",
+              "RelativeToolTip": "QLbanhang\\FrmLapHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T09:04:34.128Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmPhieuXuat.cs [Design]",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmPhieuXuat.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmPhieuXuat.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmPhieuXuat.cs [Design]",
+              "RelativeToolTip": "QLbanhang\\FrmPhieuXuat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T07:13:53.379Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmDMSanPham.cs [Design]",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmDMSanPham.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmDMSanPham.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmDMSanPham.cs [Design]",
+              "RelativeToolTip": "QLbanhang\\FrmDMSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T07:10:53.337Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmCongThuc.cs [Design]",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmCongThuc.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.cs [Design]",
+              "RelativeToolTip": "QLbanhang\\FrmCongThuc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T07:07:05.798Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmCongThuc.Designer.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.Designer.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmCongThuc.Designer.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.Designer.cs",
+              "RelativeToolTip": "QLbanhang\\FrmCongThuc.Designer.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAAAPsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T06:28:06.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCongThuc.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmCongThuc.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.cs",
+              "RelativeToolTip": "QLbanhang\\FrmCongThuc.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAiwIoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T04:35:45.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmLapHoaDon.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmLapHoaDon.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmLapHoaDon.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmLapHoaDon.cs",
+              "RelativeToolTip": "QLbanhang\\FrmLapHoaDon.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAADwv9MAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T09:05:39.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

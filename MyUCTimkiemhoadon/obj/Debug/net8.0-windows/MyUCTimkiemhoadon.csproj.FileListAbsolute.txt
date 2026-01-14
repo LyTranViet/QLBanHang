@@ -1,0 +1,14 @@
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\bin\Debug\net8.0-windows\MyUCTimkiemhoadon.deps.json
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\bin\Debug\net8.0-windows\MyUCTimkiemhoadon.dll
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\bin\Debug\net8.0-windows\MyUCTimkiemhoadon.pdb
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.csproj.AssemblyReference.cache
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.UserControl1.resources
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.csproj.GenerateResource.cache
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.GeneratedMSBuildEditorConfig.editorconfig
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.AssemblyInfoInputs.cache
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.AssemblyInfo.cs
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.csproj.CoreCompileInputs.cache
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.dll
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\refint\MyUCTimkiemhoadon.dll
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\MyUCTimkiemhoadon.pdb
+D:\project-QLUD\QLbanhang\MyUCTimkiemhoadon\obj\Debug\net8.0-windows\ref\MyUCTimkiemhoadon.dll

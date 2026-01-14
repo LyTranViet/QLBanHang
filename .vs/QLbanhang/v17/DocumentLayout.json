@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLbanhang\\QLbanhang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmcongthuc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmcongthuc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmdoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmdoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmcongthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmcongthuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|d:\\qlbanhang\\qlbanhang\\qlbanhang\\frmlaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B1ECA3-487E-4B39-9823-D038B3B0CD9F}|QLbanhang\\QLbanhang.csproj|solutionrelative:qlbanhang\\frmlaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDoanhThu.cs [Design]",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmDoanhThu.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmDoanhThu.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmDoanhThu.cs [Design]",
+              "RelativeToolTip": "QLbanhang\\FrmDoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T03:09:12.79Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmCongThuc.Designer.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.Designer.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmCongThuc.Designer.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.Designer.cs",
+              "RelativeToolTip": "QLbanhang\\FrmCongThuc.Designer.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAAAPsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T06:28:06.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmCongThuc.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmCongThuc.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmCongThuc.cs",
+              "RelativeToolTip": "QLbanhang\\FrmCongThuc.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAiwIoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T04:35:45.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmLapHoaDon.cs",
+              "DocumentMoniker": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmLapHoaDon.cs",
+              "RelativeDocumentMoniker": "QLbanhang\\FrmLapHoaDon.cs",
+              "ToolTip": "D:\\QLbanhang\\QLbanhang\\QLbanhang\\FrmLapHoaDon.cs",
+              "RelativeToolTip": "QLbanhang\\FrmLapHoaDon.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAADwv9MAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T09:05:39.384Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
